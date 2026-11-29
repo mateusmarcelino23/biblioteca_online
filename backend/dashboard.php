@@ -36,6 +36,3 @@ $totalEmprestimos = $result_loans->fetch_assoc()['total'];
 $result_pending_returns = $conn->query("SELECT COUNT(*) as total FROM emprestimos WHERE data_devolucao IS NULL");
 $totalDevolucoesPendentes = $result_pending_returns->fetch_assoc()['total'];
 
-// Agora você pode usar as variáveis:
-// $totalAlunos, $totalLivros, $totalEmprestimos, $totalDevolucoesPendentes
-// para exibir os números no dashboard

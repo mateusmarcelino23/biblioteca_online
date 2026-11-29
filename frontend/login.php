@@ -24,13 +24,13 @@ include('../backend/login.php')
 
   <!-- <img src="assets/img/gif/animacao-pra-pag-de-login.gif" alt=""> -->
 
-  <div class="dashboard-header text-center">
+  <nav class="dashboard-header text-center">
     <div class="container">
       <h1 class="mb-2">
-        <i class="fas fa-book"></i> MVC Biblioteca
+        <i class="fas fa-book"></i> Biblioteca Online
       </h1>
     </div>
-  </div>
+  </nav>
 
   <div class="login-container">
     <div class="card">
@@ -74,12 +74,32 @@ include('../backend/login.php')
             </a>
           </div>
         </form>
-        <!-- <h1 class="mb-3 text-primary">MVC Biblioteca</h1> -->
-        <p class="lead mb-4 form-label" style="font-size: medium;">
-          Facilitando acesso ao conhecimento com um sistema simples e eficiente.
-        </p>
+        <!-- Bloco de aviso embaixo do card -->
+        <div class="card mt-3 border-info">
+          <div class="card-body py-3 px-3 small">
+            <p class="fw-bold text-info mb-1">
+              <i class="fas fa-info-circle"></i> Acesso para Visitantes (Portfólio)
+            </p>
+            <p class="text-muted mb-2">
+              Utilize uma das contas abaixo para testar o sistema:
+            </p>
+
+            <div class="mb-2">
+              <div class="fw-bold"><i class="fas fa-chalkboard-teacher"></i> Professor:</div>
+              <div>Email: <code>professor@teste.com</code></div>
+              <div>Senha: <code>123456</code></div>
+            </div>
+
+            <div>
+              <div class="fw-bold"><i class="fas fa-user-shield"></i> Administrador:</div>
+              <div>Email: <code>admin@teste.com</code></div>
+              <div>Senha: <code>123456</code></div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
+  </div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

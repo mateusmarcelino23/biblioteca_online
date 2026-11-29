@@ -1,5 +1,10 @@
 <?php
 include('../backend/dashboard.php');
+
+$totalAlunos = $totalAlunos ?? 0;
+$totalLivros = $totalLivros ?? 0;
+$totalEmprestimos = $totalEmprestimos ?? 0;
+$totalDevolucoesPendentes = $totalDevolucoesPendentes ?? 0;
 ?>
 
 <!DOCTYPE html>
@@ -16,6 +21,7 @@ include('../backend/dashboard.php');
   <link rel="stylesheet" href="./assets/css/dashboard.css">
   <!-- <link rel="stylesheet" href="assets/css/global_colors.css"> -->
 </head>
+
 <body>
 
   <!-- Floating Books Background -->
@@ -31,7 +37,7 @@ include('../backend/dashboard.php');
 
   <div class="dashboard-header text-center">
     <div class="container">
-      <h1 class="mb-2">MVC Biblioteca</h1>
+      <h1 class="mb-2">Biblioteca Online</h1>
       <div class="subtitle">Bem-vindo ao seu painel de controle</div>
     </div>
   </div>
@@ -164,4 +170,5 @@ include('../backend/dashboard.php');
   <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
   <script src="assets/js/dashboard.js"></script>
 </body>
+
 </html>

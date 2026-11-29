@@ -2,7 +2,7 @@
 $conexao = "localhost";
 $usuario = "root";
 $senha = "";
-$db = "biblioteca_online";
+$db = "mvc_biblioteca";
 
 $conn = new mysqli($conexao, $usuario, $senha, $db);
 
