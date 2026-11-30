@@ -953,6 +953,8 @@ CREATE TABLE `professores` (
 --
 
 INSERT INTO `professores` (`id`, `nome`, `email`, `cpf`, `senha`, `data_cadastro`, `ultimo_login`, `ativo`, `admin`) VALUES
+(100, 'Professor Visitante', 'professor@teste.com', '11111111111', '$2y$12$agF5VDIvFPbaRQBX714j6uf2iWZgS.diYj7OK..dJs9BEobBia1jq', CURRENT_TIMESTAMP(), NULL, 1, 0),
+(200, 'Admin Visitante', 'admin@teste.com', '22222222222', '$2y$12$agF5VDIvFPbaRQBX714j6uf2iWZgS.diYj7OK..dJs9BEobBia1jq', CURRENT_TIMESTAMP(), NULL, 1, 1);
 (1, 'Laura Araújo', 'laura.ara.jo@gmail.com', '93959986289', '$2y$10$JyzuCMfmoRilQYxRnr7TXecThaaspGEbaRgYq.tIFSx8LPQKNx.py', '2025-01-20 03:42:29', '2025-10-05 00:41:32', 1, 1),
 (2, 'Eduardo Santos', 'eduardo.santos@hotmail.com', '57176542600', '$2y$10$JyzuCMfmoRilQYxRnr7TXecThaaspGEbaRgYq.tIFSx8LPQKNx.py', '2025-03-31 03:42:29', '2025-10-04 03:42:29', 1, 0),
 (3, 'Vinicius Nascimento Santos', 'vinicius.nascimento.santos@escola.edu.br', '16267524191', '$2y$10$JyzuCMfmoRilQYxRnr7TXecThaaspGEbaRgYq.tIFSx8LPQKNx.py', '2025-09-11 03:42:29', '2025-10-01 03:42:29', 1, 0),
